@@ -1,0 +1,24 @@
+The required model files are not included in this repository because they exceed GitHub's file size limits.
+
+Download them from the following Google Drive link:
+
+https://drive.google.com/drive/folders/1K804V3JGZ5MlM2O7XF-jkjPfpbZANOEf?usp=sharing
+
+After downloading, place the files inside this folder:
+
+Code/models
+
+Required files:
+
+yolov3.weights
+shape_predictor_68_face_landmarks.dat
+
+Final structure should look like:
+
+Code/models
+│
+├ yolov3.weights
+├ shape_predictor_68_face_landmarks.dat
+├ yolov3.cfg
+├ classes.TXT
+└ download_models.txt
